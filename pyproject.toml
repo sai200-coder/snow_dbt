@@ -1,5 +1,5 @@
 [project]
-name = "dbt-snowflake"
+name = "aws-dbt-snowflake"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
@@ -8,11 +8,12 @@ authors = [
 ]
 requires-python = ">=3.12"
 dependencies = [
-    "dbt-core >=1.11.2"
+    "dbt-core >=1.11.2",
+    "dbt-snowflake>=1.12.6",
 ]
 
 [project.scripts]
-dbt-snowflake = "aws_dbt_snowflake:main"
+aws-dbt-snowflake = "aws_dbt_snowflake:main"
 
 [build-system]
 requires = ["uv_build>=0.13.13,<0.14.0"]

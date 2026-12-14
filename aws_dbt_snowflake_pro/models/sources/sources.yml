@@ -1,0 +1,9 @@
+sources:
+  - name: staging
+    description: "Staging tables for the Airbnb dataset"
+    database: AIRBNB
+    schema: Staging
+    tables:
+      - name: bookings
+      - name: listings
+      - name: hosts
